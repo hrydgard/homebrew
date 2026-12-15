@@ -23,7 +23,6 @@
     ],
     "icon": "icons/laser_kombat_revised.png"
   },
-  "website": "https://github.com/sharkwouter/laserkombat",
   "source": "https://github.com/sharkwouter/laserkombat",
   "license": "GPL-3.0"
 }

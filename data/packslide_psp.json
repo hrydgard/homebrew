@@ -23,7 +23,6 @@
     ],
     "icon": "icons/packslide_psp.png"
   },
-  "website": "https://github.com/taka-tuos/packslide-psp",
   "source": "https://github.com/taka-tuos/packslide-psp",
   "license": "MIT"
 }

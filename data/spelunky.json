@@ -23,7 +23,6 @@
     ],
     "icon": "icons/spelunky.png"
   },
-  "website": "https://github.com/dbeef/spelunky-psp",
   "source": "https://github.com/dbeef/spelunky-psp",
   "license": "GPL-3.0"
 }

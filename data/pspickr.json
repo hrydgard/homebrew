@@ -25,7 +25,6 @@
     ],
     "icon": "icons/pspickr.png"
   },
-  "website": "https://github.com/joel16/PSPickr",
   "source": "https://github.com/joel16/PSPickr",
   "license": "MIT"
 }

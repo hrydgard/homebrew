@@ -23,7 +23,6 @@
     ],
     "icon": "icons/sudokul.png"
   },
-  "website": "https://github.com/Mode8fx/SuDokuL",
   "source": "https://github.com/Mode8fx/SuDokuL",
   "license": "MIT"
 }

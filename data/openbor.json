@@ -25,6 +25,5 @@
     "icon": "icons/openbor.png"
   },
   "website": "http://www.chronocrash.com",
-  "source": "https://github.com/DCurrent/openbor",
   "license": "BSD-3-Clause"
 }

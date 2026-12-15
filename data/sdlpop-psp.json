@@ -23,7 +23,6 @@
     ],
     "icon": "icons/sdlpop-psp.png"
   },
-  "website": "https://github.com/chanunnaki/SDLPoP-PSP",
   "source": "https://github.com/chanunnaki/SDLPoP-PSP",
   "license": "GPL-3.0"
 }

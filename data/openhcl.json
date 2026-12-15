@@ -23,7 +23,6 @@
     ],
     "icon": "icons/openhcl.png"
   },
-  "website": "https://github.com/JeffRuLz/OpenHCL",
   "source": "https://github.com/JeffRuLz/OpenHCL",
   "license": "GPL-3.0"
 }

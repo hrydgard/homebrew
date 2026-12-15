@@ -23,7 +23,6 @@
     ],
     "icon": "icons/blockamok_remix.png"
   },
-  "website": "https://github.com/Mode8fx/blockamok",
   "source": "https://github.com/Mode8fx/blockamok",
   "license": "MIT"
 }

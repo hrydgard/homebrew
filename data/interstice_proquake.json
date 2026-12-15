@@ -23,7 +23,6 @@
     ],
     "icon": "icons/interstice_proquake.png"
   },
-  "website": "https://github.com/MotoLegacy/Interstice-ProQuake",
   "source": "https://github.com/MotoLegacy/Interstice-ProQuake",
   "license": "GPL-2.0"
 }

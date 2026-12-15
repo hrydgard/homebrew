@@ -23,7 +23,6 @@
     ],
     "icon": "icons/pspuissance_4.png"
   },
-  "website": "https://github.com/guyver2/PSP_connect_4",
   "source": "https://github.com/guyver2/PSP_connect_4",
   "license": "GPL-3.0"
 }

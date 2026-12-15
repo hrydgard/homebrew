@@ -24,6 +24,5 @@
     "icon": "icons/openttd_psp.png"
   },
   "website": "https://sourceforge.net/projects/openttd-psp/",
-  "source": "https://sourceforge.net/projects/openttd-psp/files/",
   "license": "GPL-2.0"
 }

@@ -23,7 +23,6 @@
     ],
     "icon": "icons/tyrian_psp.png"
   },
-  "website": "https://github.com/opentyrian/opentyrian",
   "source": "https://github.com/PSP-Archive/Open-Tyrian-PSP",
   "license": "GPL-2.0"
 }

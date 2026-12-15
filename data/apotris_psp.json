@@ -23,7 +23,6 @@
     ],
     "icon": "icons/apotris_psp.png"
   },
-  "website": "https://github.com/dadcapgamer/apotrisPSP",
   "source": "https://github.com/dadcapgamer/apotrisPSP",
   "license": "AGPL-3.0"
 }

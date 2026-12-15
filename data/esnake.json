@@ -23,7 +23,6 @@
     ],
     "icon": "icons/esnake.png"
   },
-  "website": "https://github.com/Pedro-Beirao/esnake",
   "source": "https://github.com/Pedro-Beirao/esnake",
   "license": "GPL-3.0"
 }

@@ -23,7 +23,6 @@
     ],
     "icon": "icons/opensupaplex.png"
   },
-  "website": "https://github.com/sergiou87/open-supaplex",
   "source": "https://github.com/sergiou87/open-supaplex",
   "license": "GPL-3.0"
 }

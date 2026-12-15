@@ -23,7 +23,5 @@
     ],
     "icon": "icons/quake_iii_psp.png"
   },
-  "website": "https://github.com/Crow-bar/PSPQuake3",
-  "source": "https://github.com/Crow-bar/PSPQuake3",
   "license": "GPL-2.0"
 }

@@ -23,7 +23,6 @@
     ],
     "icon": "icons/hydra_castle_labyrinth.png"
   },
-  "website": "https://github.com/carstene1ns/hydracastlelabyrinth",
   "source": "https://github.com/carstene1ns/hydracastlelabyrinth",
   "license": "GPL-2.0"
 }
