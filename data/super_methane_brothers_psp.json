@@ -24,5 +24,8 @@
       "https://archive.org/download/smb-psp.-7z/SMB_00564_00002.png"
     ],
     "icon": "icons/super_methane_brothers_psp.png"
-  }
+  },
+  "website": "https://methane.sourceforge.net/",
+  "source": "https://github.com/PSP-Archive/Super-Methane-Brothers-PSP",
+  "license": "GPL-2.0"
 }

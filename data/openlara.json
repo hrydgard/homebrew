@@ -22,5 +22,8 @@
       "https://archive.org/download/open-lara.-7z/OPEN00786_00005.jpg"
     ],
     "icon": "icons/openlara.png"
-  }
+  },
+  "website": "http://xproger.info/projects/OpenLara/",
+  "source": "https://github.com/XProger/OpenLara",
+  "license": "BSD-2-Clause"
 }

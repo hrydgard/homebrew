@@ -22,5 +22,8 @@
       "https://archive.org/download/daveGnukemPSP.7z/DAVE01274_00001.png"
     ],
     "icon": "icons/dave_gnukem_psp.png"
-  }
+  },
+  "website": "https://djoffe.com/gnukem/",
+  "source": "https://github.com/PSP-Archive/daveGnukemPSP",
+  "license": "GPL-2.0"
 }

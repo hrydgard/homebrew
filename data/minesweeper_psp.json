@@ -22,5 +22,7 @@
       "https://archive.org/download/minesweeper-psp-master/MINE02269_00001.png"
     ],
     "icon": "icons/minesweeper_psp.png"
-  }
+  },
+  "website": "https://github.com/5pilow/minesweeper-psp",
+  "source": "https://github.com/5pilow/minesweeper-psp"
 }

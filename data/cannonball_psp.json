@@ -22,5 +22,7 @@
       "https://archive.org/download/cb-psp-moreframes-0.03/CBHO00133_00000.png"
     ],
     "icon": "icons/cannonball_psp.png"
-  }
+  },
+  "website": "https://github.com/Wa59/cannonball-psp",
+  "source": "https://github.com/Wa59/cannonball-psp"
 }

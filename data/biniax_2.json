@@ -24,5 +24,8 @@
       "https://archive.org/download/biniax-2-psp.-7z/20210723014616.png"
     ],
     "icon": "icons/biniax_2.png"
-  }
+  },
+  "website": "http://www.biniax.com/",
+  "source": "https://github.com/PSP-Archive/BINIAX2PSP",
+  "license": "Zlib"
 }

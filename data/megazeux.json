@@ -24,5 +24,8 @@
       "https://archive.org/download/mzx292f-psp.7z/MZX200994_00000.jpg"
     ],
     "icon": "icons/megazeux.png"
-  }
+  },
+  "website": "https://www.digitalmzx.com/",
+  "source": "https://github.com/MegaZeux/megazeux",
+  "license": "GPL-2.0"
 }

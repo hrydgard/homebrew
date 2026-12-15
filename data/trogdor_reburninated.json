@@ -22,5 +22,8 @@
       "https://archive.org/download/trogdor-rb/TROG00930_00000.png"
     ],
     "icon": "icons/trogdor_reburninated.png"
-  }
+  },
+  "website": "https://github.com/Mode8fx/Trogdor-Reburninated",
+  "source": "https://github.com/Mode8fx/Trogdor-Reburninated",
+  "license": "MIT"
 }

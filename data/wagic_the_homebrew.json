@@ -25,5 +25,7 @@
       "https://archive.org/download/wth-0186-psp.-7z/pic_0003.png"
     ],
     "icon": "icons/wagic_the_homebrew.png"
-  }
+  },
+  "website": "https://github.com/WagicProject/wagic",
+  "source": "https://github.com/WagicProject/wagic"
 }

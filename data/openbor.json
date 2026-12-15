@@ -23,5 +23,8 @@
       "https://archive.org/download/open-bor.-7z/snap003.bmp.png"
     ],
     "icon": "icons/openbor.png"
-  }
+  },
+  "website": "http://www.chronocrash.com",
+  "source": "https://github.com/DCurrent/openbor",
+  "license": "BSD-3-Clause"
 }

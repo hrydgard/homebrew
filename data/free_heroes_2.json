@@ -24,5 +24,6 @@
       "https://archive.org/download/fheroes.7z/snap002.png"
     ],
     "icon": "icons/free_heroes_2.png"
-  }
+  },
+  "website": "https://ihhub.github.io/fheroes2/"
 }

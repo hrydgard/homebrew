@@ -24,5 +24,6 @@
       "https://archive.org/download/hex-a-hop.7z/HEX-00839_00000.png"
     ],
     "icon": "icons/hex-a-hop.png"
-  }
+  },
+  "website": "https://hexahop.sourceforge.net/"
 }

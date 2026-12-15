@@ -24,5 +24,8 @@
       "https://archive.org/download/wolf-4-sdl-psp.-v-1.0/EBOO00649_00000.png"
     ],
     "icon": "icons/wolf4sdl-psp.png"
-  }
+  },
+  "website": "https://github.com/Wolf3s/Wolf4SDL-PSP",
+  "source": "https://github.com/Wolf3s/Wolf4SDL-PSP",
+  "license": "GPL-2.0"
 }

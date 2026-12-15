@@ -22,5 +22,7 @@
       "https://archive.org/download/yapong_v1.7z/YAPO00916_00000.jpg"
     ],
     "icon": "icons/yapong.png"
-  }
+  },
+  "website": "https://github.com/xerpi/yapong",
+  "source": "https://github.com/xerpi/yapong"
 }

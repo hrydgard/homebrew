@@ -24,5 +24,8 @@
       "https://archive.org/download/psp-just-monika-slim.-7z/PSP-01362_00000.jpg"
     ],
     "icon": "icons/psp_just_monika.png"
-  }
+  },
+  "website": "https://github.com/IridescentRose/PSP-Just-Monika",
+  "source": "https://github.com/IridescentRose/PSP-Just-Monika",
+  "license": "MIT"
 }

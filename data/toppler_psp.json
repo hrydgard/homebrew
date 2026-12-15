@@ -24,5 +24,6 @@
       "https://archive.org/download/toppler.7z/TOPP00774_00000.png"
     ],
     "icon": "icons/toppler_psp.png"
-  }
+  },
+  "website": "https://toppler.sourceforge.net/"
 }

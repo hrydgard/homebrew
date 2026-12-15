@@ -24,5 +24,8 @@
       "https://archive.org/download/psp-agj.-7z/PSP-00498_00000.png"
     ],
     "icon": "icons/kingdom_of_flesh_[original].png"
-  }
+  },
+  "website": "https://iridescentrose1337.itch.io/kingdom-of-flesh-old",
+  "source": "https://github.com/IridescentRose/KOF-Original",
+  "license": "GPL-3.0"
 }

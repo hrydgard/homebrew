@@ -22,5 +22,8 @@
       "https://archive.org/download/hclpsp-1.0.7z/HCLP00601_00000.jpg"
     ],
     "icon": "icons/hydra_castle_labyrinth.png"
-  }
+  },
+  "website": "https://github.com/carstene1ns/hydracastlelabyrinth",
+  "source": "https://github.com/carstene1ns/hydracastlelabyrinth",
+  "license": "GPL-2.0"
 }

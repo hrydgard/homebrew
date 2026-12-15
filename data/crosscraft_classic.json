@@ -22,5 +22,8 @@
       "https://archive.org/download/cross-craft-psp/CROS01306_00000.png"
     ],
     "icon": "icons/crosscraft_classic.png"
-  }
+  },
+  "website": "https://github.com/CrossCraft/CrossCraft-Classic",
+  "source": "https://github.com/CrossCraft/CrossCraft-Classic",
+  "license": "MPL-2.0"
 }

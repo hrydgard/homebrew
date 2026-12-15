@@ -23,5 +23,7 @@
       "https://archive.org/download/launcher.-7z/pic_0002.jpg"
     ],
     "icon": "icons/minecraft-psp.png"
-  }
+  },
+  "website": "https://github.com/IridescentRose/MC-PSP",
+  "source": "https://github.com/IridescentRose/MC-PSP"
 }

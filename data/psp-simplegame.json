@@ -24,5 +24,7 @@
       "https://archive.org/download/psp-simple-game-main/PSP-01750_00000.png"
     ],
     "icon": "icons/psp-simplegame.png"
-  }
+  },
+  "website": "https://github.com/jchome/PSP-SimpleGame",
+  "source": "https://github.com/jchome/PSP-SimpleGame"
 }

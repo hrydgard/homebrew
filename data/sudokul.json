@@ -22,5 +22,8 @@
       "https://archive.org/download/su-doku-l/SDKL39690_00000.png"
     ],
     "icon": "icons/sudokul.png"
-  }
+  },
+  "website": "https://github.com/Mode8fx/SuDokuL",
+  "source": "https://github.com/Mode8fx/SuDokuL",
+  "license": "MIT"
 }

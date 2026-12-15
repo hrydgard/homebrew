@@ -22,5 +22,6 @@
       "https://archive.org/download/psplbreakout2.7z/PSPL01358_00000.png"
     ],
     "icon": "icons/psplbreakout2.png"
-  }
+  },
+  "website": "https://lgames.sourceforge.io/LBreakout2/"
 }
